@@ -19,7 +19,7 @@ type State =
   | { status: "done"; outcome: FixOutcome }
   | { status: "failed"; error: FixError };
 
-const WIDTH = 560;
+const WIDTH = 800;
 const MIN_HEIGHT = 120;
 const MAX_HEIGHT = 520;
 
@@ -287,7 +287,7 @@ function PersonaSwitcher({
 
   return (
     <div className="no-drag flex items-center gap-0.5 overflow-x-auto">
-      {personas.slice(0, 5).map((persona) => {
+      {personas.map((persona) => {
         const active = persona.id === activeId;
         return (
           <button
